@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة pettingzoo للغة APL
 
 بيئات متعددة الوكلاء. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pettingzoo`.
